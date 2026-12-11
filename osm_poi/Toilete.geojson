@@ -164,6 +164,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.7967524,
+          49.3908112
+        ]
+      },
+      "properties": {
+        "osm_id": 14477144834,
+        "beschränkung": "Zahlungspflichtig",
+        "access": "customers",
+        "amenity": "toilets",
+        "fee": "no",
+        "female": "yes",
+        "male": "yes",
+        "operator": "EDEKA Arlt",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           8.83669738,
           49.398708920000004
         ]

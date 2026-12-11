@@ -122,9 +122,9 @@
       "properties": {
         "osm_id": 25048479,
         "beschränkung": "Kostenfrei",
+        "dog": "no",
         "leisure": "playground",
-        "name": "Ziegelhütte-Leinpfad",
-        "opening_hours": "08:00-13:00,15:00-20:00"
+        "name": "Ziegelhütte-Leinpfad"
       }
     },
     {
