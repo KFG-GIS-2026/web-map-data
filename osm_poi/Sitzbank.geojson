@@ -3656,8 +3656,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.7709324,
-          49.3724647
+          8.7709609,
+          49.3724324
         ]
       },
       "properties": {
@@ -3821,10 +3821,9 @@
         "beschränkung": "Kostenfrei",
         "amenity": "bench",
         "backrest": "yes",
-        "colour": "green",
+        "colour": "brown",
         "material": "wood",
-        "seats": "3",
-        "source:position": "HiRes aerial imagery"
+        "seats": "4"
       }
     },
     {
