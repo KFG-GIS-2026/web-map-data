@@ -55,6 +55,7 @@
         "description": "Öffnungszeiten beachten",
         "fee": "no",
         "name": "Refill-Station",
+        "opening_hours": "Mo: Geschlossen (Ruhetag) Di - Fr: 9:00-17:00 Uhr Sa + So: 9:30-17:00 Uhr",
         "operator": "Café m&e",
         "website": "https://refill-deutschland.de/karte/"
       }
@@ -76,6 +77,7 @@
         "description": "Öffnungszeiten beachten",
         "fee": "no",
         "name": "Refill-Station",
+        "opening_hours": "Öffnungszeiten Stadtbücherei: Mo 15–18 Uhr Mi 10–13 Uhr und 15–18 Uhr Do-Fr 15–18 Uhr Sa 10–13 Uhr  Öffnungszeiten Museum: Sa 10–16 Uhr So 11– 17 Uhr (nur zu Sonderausstellungen)",
         "operator": "Stadtbücherei & Museum im Alten Rathaus",
         "website": "https://refill-deutschland.de/karte/"
       }
@@ -98,6 +100,7 @@
         "fee": "no",
         "man_made": "water_tap",
         "name": "Refill-Station",
+        "opening_hours": "Mo 08:30 - 13:00 15:00 - 18:30 Di 08:30 - 13:00 15:00 - 18:30 Mi 08:30 - 13:00 Do 08:30 - 13:00 15:00 - 18:30 Fr 08:30 - 13:00 15:00 - 18:30 Sa 08:30 - 13:00",
         "operator": "Markt-Apotheke",
         "website": "https://refill-deutschland.de/karte/"
       }
@@ -138,9 +141,10 @@
         "access": "yes",
         "amenity": "drinking_water",
         "bottle": "yes",
-        "description": "Wasserspender der Stadtwerke neben dem Energieladen im Bürgerbüro.\nÖffnungszeiten Rathaus:\nMo 08:00-12:00 Uhr\nDi 08:00-12:00 Uhr (nur nach vorheriger Terminvereinbarung)\nMi 08:00-12:00 Uhr\nDo 14:00-18:00 Uhr\nFr 08:00-12:00 Uhr",
+        "description": "Wasserspender der Stadtwerke neben dem Energieladen im Bürgerbüro.",
         "fee": "no",
         "name": "Refill-Station",
+        "opening_hours": "Öffnungszeiten Rathaus: Mo 08:00-12:00 Uhr Di 08:00-12:00 Uhr (nur nach vorheriger Terminvereinbarung) Mi 08:00-12:00 Uhr Do 14:00-18:00 Uhr Fr 08:00-12:00 Uhr",
         "operator": "Energieladen der Stadtwerke im Rathaus",
         "wheelchair": "yes"
       }
@@ -162,6 +166,49 @@
         "description": "Öffnungszeiten:\nMontag: 14:30 - 18:30\nDienstag: 10:00 -13:00 und 14:30 - 18:30\nMittwoch: 10:00 -13:00\nDonnerstag: 10:00 -13:00 und 14:30 - 18:30\nFreitag: 10:00 -13:00 und 14:30 - 18:30\nSamstag: 10:00 -13:00",
         "fee": "no",
         "name": "Refill-Station",
+        "opening_hours": "Montag: 14:30 - 18:30 Dienstag: 10:00 -13:00 und 14:30 - 18:30 Mittwoch: 10:00 -13:00 Donnerstag: 10:00 -13:00 und 14:30 - 18:30 Freitag: 10:00 -13:00 und 14:30 - 18:30 Samstag: 10:00 -13:00",
+        "website": "https://refill-deutschland.de/karte/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7983532,
+          49.3944996
+        ]
+      },
+      "properties": {
+        "osm_id": 14501128703,
+        "beschränkung": "Kostenfrei",
+        "amenity": "drinking_water",
+        "bottle": "yes",
+        "description": "Öffnungszeiten beachten",
+        "fee": "no",
+        "opening_hours": "Montag: Ruhetag Dienstag: nur Auslieferungen bzw. geöffnet nach Vereinbarung) Mittwoch: 10-13 Uhr Donnerstag und Freitag: 10-13 und 15-18 Uhr Samstag: 9.30-13 Uhr",
+        "operator": "Frieda's Delikates & Schönes",
+        "website": "https://refill-deutschland.de/karte/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7982531,
+          49.3945891
+        ]
+      },
+      "properties": {
+        "osm_id": 14501128704,
+        "beschränkung": "Kostenfrei",
+        "amenity": "drinking_water",
+        "bottle": "yes",
+        "description": "Öffnungszeiten beachten",
+        "fee": "no",
+        "opening_hours": "Mo, Di, Do geschlossen Mi, Fr 18 – 20:30 Uhr Sa 13:30 – 19:30 Uhr So 10 – 16 Uhr",
+        "operator": "Kleine Keramik",
         "website": "https://refill-deutschland.de/karte/"
       }
     }
