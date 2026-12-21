@@ -55,7 +55,7 @@
         "description": "Öffnungszeiten beachten",
         "fee": "no",
         "name": "Refill-Station",
-        "opening_hours": "Mo: Geschlossen (Ruhetag) Di - Fr: 9:00-17:00 Uhr Sa + So: 9:30-17:00 Uhr",
+        "opening_hours": "Mo closed, Tu-Fr: 09:00-17:00, Sa,Su: 09:30-17:00",
         "operator": "Café m&e",
         "website": "https://refill-deutschland.de/karte/"
       }
@@ -100,7 +100,7 @@
         "fee": "no",
         "man_made": "water_tap",
         "name": "Refill-Station",
-        "opening_hours": "Mo 08:30 - 13:00 15:00 - 18:30 Di 08:30 - 13:00 15:00 - 18:30 Mi 08:30 - 13:00 Do 08:30 - 13:00 15:00 - 18:30 Fr 08:30 - 13:00 15:00 - 18:30 Sa 08:30 - 13:00",
+        "opening_hours": "Mo, Tu, Th,Fr 08:30 - 13:00, 15:00 - 18:30, We, Sa 08:30 - 13:00",
         "operator": "Markt-Apotheke",
         "website": "https://refill-deutschland.de/karte/"
       }
@@ -166,7 +166,7 @@
         "description": "Öffnungszeiten:\nMontag: 14:30 - 18:30\nDienstag: 10:00 -13:00 und 14:30 - 18:30\nMittwoch: 10:00 -13:00\nDonnerstag: 10:00 -13:00 und 14:30 - 18:30\nFreitag: 10:00 -13:00 und 14:30 - 18:30\nSamstag: 10:00 -13:00",
         "fee": "no",
         "name": "Refill-Station",
-        "opening_hours": "Montag: 14:30 - 18:30 Dienstag: 10:00 -13:00 und 14:30 - 18:30 Mittwoch: 10:00 -13:00 Donnerstag: 10:00 -13:00 und 14:30 - 18:30 Freitag: 10:00 -13:00 und 14:30 - 18:30 Samstag: 10:00 -13:00",
+        "opening_hours": "Mo 14:30-18:30, Tu,Th, Fr 10:00-13:00,14:30-18:30, We,Sa 10:00-13:00",
         "website": "https://refill-deutschland.de/karte/"
       }
     },
@@ -207,7 +207,7 @@
         "bottle": "yes",
         "description": "Öffnungszeiten beachten",
         "fee": "no",
-        "opening_hours": "Mo, Di, Do geschlossen Mi, Fr 18 – 20:30 Uhr Sa 13:30 – 19:30 Uhr So 10 – 16 Uhr",
+        "opening_hours": "Mo, Tu,Th closed; We, Fr 18:00-20:30, Sa 13:30-19:30, Su 10-16",
         "operator": "Kleine Keramik",
         "website": "https://refill-deutschland.de/karte/"
       }
