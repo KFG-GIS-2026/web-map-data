@@ -55,7 +55,7 @@
         "description": "Öffnungszeiten beachten",
         "fee": "no",
         "name": "Refill-Station",
-        "opening_hours": "Mo closed, Tu-Fr: 09:00-17:00, Sa,Su: 09:30-17:00",
+        "opening_hours": "Mo closed, Tu-Fr 09:00-17:00, Sa,Su 09:30-17:00",
         "operator": "Café m&e",
         "website": "https://refill-deutschland.de/karte/"
       }
@@ -207,7 +207,7 @@
         "bottle": "yes",
         "description": "Öffnungszeiten beachten",
         "fee": "no",
-        "opening_hours": "Mo, Tu,Th closed; We, Fr 18:00-20:30, Sa 13:30-19:30, Su 10-16",
+        "opening_hours": "Mo,Tu,Th closed; We,Fr 18:00-20:30, Sa 13:30-19:30, Su 10:00-16:00",
         "operator": "Kleine Keramik",
         "website": "https://refill-deutschland.de/karte/"
       }
